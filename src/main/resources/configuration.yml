@@ -1,0 +1,9 @@
+app:
+  behavior:
+    feature-enabled: true
+    max-retry-attempts: 5
+
+db:
+  DB_URL: jdbc:postgresql://localhost:5432/upflash
+  DB_USER: postgres
+  DB_PASS: somethingsomething424049948

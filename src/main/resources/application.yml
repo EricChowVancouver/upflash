@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: upflash
+  datasource:
+    url: ${db.DB_URL:blank}
+    username: ${db.DB_USER:postgres}
+    password: ${db.DB_PASS:postgres}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  config:
+    import:
+      - configuration.yml
